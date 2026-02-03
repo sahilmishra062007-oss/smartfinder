@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Deep AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#5b7cfa">
+</head>
+<body>
+<div class="app">
+  <div class="header">🤖 Deep AI Assistant</div>
+
+  <div id="chatBox" class="chat-box">
+    <div class="msg bot">
+      Namaste 👋  
+      Mai aapka AI assistant hoon — chat karo, PDF/video/YouTube sab dhoondh sakte ho 🙂
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input id="userInput" type="text" placeholder="Type your question..." />
+    <button id="sendBtn">Send</button>
+    <button id="voiceBtn">🎤</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('sw.js')
+  .then(() => console.log('Service Worker Registered'))
+  .catch(err => console.log(err));
+}
+</script>
+</body>
+</html>
